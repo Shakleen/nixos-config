@@ -6,10 +6,6 @@
 		wget
 		unzip
 		ripgrep
-		fd
-		fzf
-		bat
-		eza
 		tmux
 	];
 }
