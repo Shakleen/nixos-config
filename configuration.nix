@@ -11,6 +11,7 @@
 	];
 
 	nix.settings.experimental-features = [ "nix-command" "flakes" ];
+	nixpkgs.config.allowUnfree = true;
 
 	boot = {
 		loader = {
@@ -97,6 +98,7 @@
 		tmux
 		bitwarden-desktop
 		bitwarden-cli
+		google-chrome
 		alacritty
 		wl-clipboard
 		brightnessctl
@@ -110,8 +112,6 @@
 
 	# Configure Programs
 	programs = {
-		firefox.enable = true;
-
 		hyprland = {
 			enable = true;
 			xwayland.enable = true;
