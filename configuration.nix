@@ -2,12 +2,15 @@
 # your system. Help is available in the configuration.nix(5) man page, on
 # https://search.nixos.org/options and in the NixOS manual (`nixos-help`).
 
-{ config, lib, pkgs, ... }: {
+{ config, lib, pkgs, inputs, ... }: {
 
 	imports = [ 
+		inputs.noctalia-greeter.nixosModules.default
 		# Include the results of the hardware scan.
 		/etc/nixos/hardware-configuration.nix
 	];
+
+	nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
 	boot = {
 		loader = {
@@ -29,33 +32,34 @@
 	i18n.defaultLocale = "en_US.UTF-8";
 
 	security.rtkit.enable = true;
-	
-	# Sound
-	services.pipewire = {
-		enable = true;
-		pulse.enable = true;
-		alsa.enable = true;
-		alsa.support32Bit = true;
-		wireplumber.enable = true;
-	};
 
-	# Touchpad
-	services.libinput = {
-		enable = true;
-		touchpad = {
-			tapping = true;
-			naturalScrolling = true;
-			disableWhileTyping = true;
+	services = {
+		pipewire = {
+			enable = true;
+			pulse.enable = true;
+			alsa.enable = true;
+			alsa.support32Bit = true;
+			wireplumber.enable = true;
 		};
-	};
 
-	# OpenSSH
-	services.openssh = {
-		enable = true;
-		settings = {
-			PermitRootLogin = "no";
-			PasswordAuthentication = true;
+		libinput = {
+			enable = true;
+			touchpad = {
+				tapping = true;
+				naturalScrolling = true;
+				disableWhileTyping = true;
+			};
 		};
+
+		openssh = {
+			enable = true;
+			settings = {
+				PermitRootLogin = "no";
+				PasswordAuthentication = true;
+			};
+		};
+
+		displayManager.noctalia-greeter.enable = true;
 	};
 
 	# Swap devices
@@ -99,6 +103,8 @@
 		pavucontrol
 		networkmanagerapplet
 		xdg-utils
+
+		inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
 	];
 
 	# Configure Programs
