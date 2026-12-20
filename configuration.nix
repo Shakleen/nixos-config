@@ -106,6 +106,7 @@
 		pavucontrol
 		networkmanagerapplet
 		xdg-utils
+		claude-code
 
 		inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
 	];
