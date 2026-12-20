@@ -4,6 +4,10 @@
 	inputs = {
 		nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
 		noctalia.url = "github:noctalia-dev/noctalia";
+		luciole = {
+			url = "github:noctalia-dev/luciole/v1.2.0";
+			inputs.nixpkgs.follows = "nixpkgs";
+		};
 		noctalia-greeter = {
 			url = "github:noctalia-dev/noctalia-greeter";
 			inputs.nixpkgs.follows = "nixpkgs";

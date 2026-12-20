@@ -2,7 +2,10 @@
 { pkgs, inputs, ... }: {
 	imports = [
 		inputs.noctalia-greeter.nixosModules.default
+		inputs.luciole.nixosModules.default
 	];
+
+	programs.luciole.enable = true;
 
 	services.displayManager.noctalia-greeter.enable = true;
 
