@@ -95,7 +95,8 @@
 		bat
 		eza
 		tmux
-
+		bitwarden-desktop
+		bitwarden-cli
 		alacritty
 		wl-clipboard
 		brightnessctl
