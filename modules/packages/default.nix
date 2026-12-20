@@ -1,0 +1,8 @@
+# System packages, grouped by purpose. Add a new file per group.
+{ ... }: {
+	imports = [
+		./cli.nix
+		./dev.nix
+		./apps.nix
+	];
+}

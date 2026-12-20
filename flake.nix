@@ -14,7 +14,7 @@
 		nixosConfigurations."ishrak-nixos" = nixpkgs.lib.nixosSystem {
 			system = "x86_64-linux";
 			specialArgs = { inherit inputs; };
-			modules = [ ./configuration.nix ];
+			modules = [ ./hosts/ishrak-nixos ];
 		};
 	};
 }
