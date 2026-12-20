@@ -6,7 +6,7 @@
 		local mod = "SUPER"
 
 		local terminal    = "alacritty"
-		local browser     = "google-chrome-stable"
+		local browser     = "google-chrome"
 		local fileManager = "luciole"
 		local launcher    = "noctalia msg panel-toggle launcher"
 		local lock        = "noctalia msg session lock"
