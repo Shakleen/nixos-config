@@ -1,6 +1,22 @@
-# Nix OS Configuration
+# NixOS Configuration
 
-This repository contains my NixOS configuration. It's main purpose to have a reproducable OS. In case things go wrong, I can use the contents of this repo to spin up and exact copy of my OS, just the way I like it.
+A flake-based NixOS configuration for my machine (`ishrak-nixos`): AMD GPU (RX 9060 XT), Hyprland on Wayland, a Neovim/zsh dev setup, and local LLM tooling. It exists so I can rebuild an exact copy of my OS from this repo if things go wrong.
+
+## What's installed
+
+| Group | Contents |
+|---|---|
+| `modules/core` | systemd-boot with the latest kernel, NetworkManager, locale, swap, nix/flake settings |
+| `modules/hardware` | AMD GPU (ROCm/Mesa), PipeWire audio, libinput, Windows NTFS SSD mounted at `/mnt/windows` (udisks2/gvfs) |
+| `modules/desktop` | Hyprland (+ XWayland), Noctalia shell and greeter, Luciole file manager, keybinds, keyring; helpers: Alacritty, brightnessctl, playerctl, pavucontrol, nm-applet, wl-clipboard |
+| `modules/services` | OpenSSH (no root login), rootless Docker |
+| `modules/programs` | Configured tools: Neovim (LazyVim, with LSPs/formatters for Nix, Lua, Go, C/C++, TS/JS, Python, Dart/Flutter, Markdown), zsh (Starship, Zinit plugins, fzf-tab), fzf/fd/bat/eza/zoxide, git (SSH-signed commits), SSH agent, Alacritty and Herdr configs, JetBrainsMono Nerd Font |
+| `modules/packages/cli` | curl, wget, unzip, ripgrep, tmux |
+| `modules/packages/dev` | git, gh, gcc, gnumake, claude-code |
+| `modules/packages/llm` | llama.cpp built for ROCm (gfx1200 only), pi-agent (pinned prebuilt binary) |
+| `modules/packages/apps` | Google Chrome, Bitwarden (desktop + CLI), Herdr, qBittorrent, mpv |
+| `config/` | Dotfiles (nvim, alacritty, herdr) symlinked into `~/.config` on each rebuild |
+| `users/` | User account |
 
 ## Layout
 
