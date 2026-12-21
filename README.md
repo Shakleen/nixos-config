@@ -10,7 +10,7 @@ A flake-based NixOS configuration for my machine (`ishrak-nixos`): AMD GPU (RX 9
 | `modules/hardware` | AMD GPU (ROCm/Mesa), PipeWire audio, libinput, Windows NTFS SSD mounted at `/mnt/windows` (udisks2/gvfs) |
 | `modules/desktop` | Hyprland (+ XWayland), Noctalia shell and greeter, Luciole file manager, keybinds, keyring; helpers: Alacritty, brightnessctl, playerctl, pavucontrol, nm-applet, wl-clipboard |
 | `modules/services` | OpenSSH (no root login), rootless Docker |
-| `modules/programs` | Configured tools: Neovim (LazyVim, with LSPs/formatters for Nix, Lua, Go, C/C++, TS/JS, Python, Dart/Flutter, Markdown), zsh (Starship, Zinit plugins, fzf-tab), fzf/fd/bat/eza/zoxide, git (SSH-signed commits), SSH agent, Alacritty and Herdr configs, JetBrainsMono Nerd Font |
+| `modules/programs` | Configured tools: Neovim (LazyVim, with LSPs/formatters for Nix, Lua, Go, C/C++, TS/JS, Python, Dart/Flutter, Markdown), zsh (Starship, Zinit plugins, fzf-tab), fzf/fd/bat/eza/zoxide, git (SSH-signed commits), SSH agent, mise (dev tool manager, with nix-ld), Alacritty and Herdr configs, JetBrainsMono Nerd Font |
 | `modules/packages/cli` | curl, wget, unzip, ripgrep, tmux |
 | `modules/packages/dev` | git, gh, gcc, gnumake, claude-code |
 | `modules/packages/llm` | llama.cpp built for ROCm (gfx1200 only), pi-agent (pinned prebuilt binary) |
