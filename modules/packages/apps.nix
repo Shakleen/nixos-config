@@ -6,6 +6,7 @@
 		bitwarden-cli
 		herdr-desktop
 		qbittorrent
+		obsidian
 		mpv
 	];
 }

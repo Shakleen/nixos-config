@@ -11,6 +11,8 @@
 		local launcher    = "noctalia msg panel-toggle launcher"
 		local herdr       = "herdr-app"
 		local lock        = "noctalia msg session lock"
+		local powerMenu   = "noctalia msg panel-toggle session-panel"
+		local notes       = "obsidian"
 
 		hl.bind(mod .. " + Return",        hl.dsp.exec_cmd(terminal))
 		hl.bind(mod .. " + Space",         hl.dsp.exec_cmd(launcher))
@@ -19,6 +21,9 @@
 		hl.bind(mod .. " + CTRL + Return", hl.dsp.exec_cmd(herdr))
 		hl.bind(mod .. " + W",             hl.dsp.window.close())
 		hl.bind(mod .. " + CTRL + SHIFT + L", hl.dsp.exec_cmd(lock))
+		hl.bind(mod .. " + F",             hl.dsp.window.fullscreen())
+		hl.bind(mod .. " + Escape",        hl.dsp.exec_cmd(powerMenu))
+		hl.bind(mod .. " + SHIFT + O",     hl.dsp.exec_cmd(notes))
 
 		-- Always open apps on fixed workspaces
 		hl.window_rule({ name = "browser-ws3", match = { class = "^google-chrome$" },        workspace = "3" })
