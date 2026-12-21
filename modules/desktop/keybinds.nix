@@ -24,6 +24,7 @@
 		hl.window_rule({ name = "browser-ws3", match = { class = "^google-chrome$" },        workspace = "3" })
 		hl.window_rule({ name = "herdr-ws1",   match = { class = "^herdr-app$" },            workspace = "1" })
 		hl.window_rule({ name = "files-ws4",   match = { class = "^dev\\.noctalia\\.luciole$" }, workspace = "4" })
+		hl.window_rule({ name = "mpv-ws5",     match = { class = "^mpv$" },                  workspace = "5" })
 
 		-- Focus movement (vim keys + arrows)
 		local focus = {

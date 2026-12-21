@@ -5,5 +5,7 @@
 		bitwarden-desktop
 		bitwarden-cli
 		herdr-desktop
+		qbittorrent
+		mpv
 	];
 }
