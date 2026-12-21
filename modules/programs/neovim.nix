@@ -55,9 +55,6 @@ in {
 		marksman
 		markdownlint-cli2
 		markdown-toc
-		# Dart / Flutter
-		dart
-		flutter
 		# Python
 		python3
 		uv
