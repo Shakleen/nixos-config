@@ -5,6 +5,7 @@
 		gh
 		gcc
 		gnumake
+		just
 		claude-code
 	];
 }
