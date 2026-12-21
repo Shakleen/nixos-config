@@ -4,5 +4,6 @@
 		google-chrome
 		bitwarden-desktop
 		bitwarden-cli
+		herdr-desktop
 	];
 }

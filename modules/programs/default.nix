@@ -1,6 +1,7 @@
 { ... }: {
 	imports = [
 		./git.nix
+		./herdr.nix
 		./neovim.nix
 		./shell-tools.nix
 		./ssh.nix
