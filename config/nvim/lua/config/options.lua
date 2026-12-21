@@ -1,0 +1,1 @@
+-- Extra options; loaded by LazyVim before startup
