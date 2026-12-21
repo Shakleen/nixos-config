@@ -5,6 +5,5 @@
 		./dev.nix
 		./llm.nix
 		./apps.nix
-		./android.nix
 	];
 }

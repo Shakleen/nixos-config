@@ -7,6 +7,7 @@
 		herdr-desktop
 		qbittorrent
 		obsidian
+		android-studio # SDK/adb versions come from each project's shell.nix
 		mpv
 	];
 
