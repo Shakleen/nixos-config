@@ -9,14 +9,21 @@
 		local browser     = "google-chrome"
 		local fileManager = "luciole"
 		local launcher    = "noctalia msg panel-toggle launcher"
+		local herdr       = "herdr-app"
 		local lock        = "noctalia msg session lock"
 
 		hl.bind(mod .. " + Return",        hl.dsp.exec_cmd(terminal))
 		hl.bind(mod .. " + Space",         hl.dsp.exec_cmd(launcher))
-		hl.bind(mod .. " + B",             hl.dsp.exec_cmd(browser))
-		hl.bind(mod .. " + F",             hl.dsp.exec_cmd(fileManager))
+		hl.bind(mod .. " + SHIFT + B",     hl.dsp.exec_cmd(browser))
+		hl.bind(mod .. " + SHIFT + F",     hl.dsp.exec_cmd(fileManager))
+		hl.bind(mod .. " + CTRL + Return", hl.dsp.exec_cmd(herdr))
 		hl.bind(mod .. " + W",             hl.dsp.window.close())
 		hl.bind(mod .. " + CTRL + SHIFT + L", hl.dsp.exec_cmd(lock))
+
+		-- Always open apps on fixed workspaces
+		hl.window_rule({ name = "browser-ws3", match = { class = "^google-chrome$" },        workspace = "3" })
+		hl.window_rule({ name = "herdr-ws1",   match = { class = "^herdr-app$" },            workspace = "1" })
+		hl.window_rule({ name = "files-ws4",   match = { class = "^dev\\.noctalia\\.luciole$" }, workspace = "4" })
 
 		-- Focus movement (vim keys + arrows)
 		local focus = {
