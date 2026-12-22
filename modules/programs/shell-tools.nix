@@ -27,7 +27,8 @@ in {
 		extraPackages = with pkgs.bat-extras; [ batman batdiff batgrep ];
 	};
 
-	environment.systemPackages = [ pkgs.fzf-git-sh pkgs.fd pkgs.eza ];
+	# fd and eza need the pkgs. prefix: the let bindings above shadow them inside `with`
+	environment.systemPackages = with pkgs; [ fzf-git-sh pkgs.fd pkgs.eza btop fastfetch ];
 
 	environment.variables = {
 		FZF_DEFAULT_COMMAND = "${fd} --type f --hidden --follow --exclude .git";
