@@ -15,7 +15,7 @@ A flake-based NixOS configuration for my machine (`ishrak-nixos`): AMD GPU (RX 9
 | `modules/packages/dev` | git, gh, gcc, gnumake, claude-code |
 | `modules/packages/llm` | llama.cpp built for ROCm (gfx1200 only), pi-agent (pinned prebuilt binary) |
 | `modules/packages/apps` | Google Chrome, Bitwarden (desktop + CLI), Herdr, qBittorrent, mpv |
-| `config/` | Dotfiles (nvim, alacritty, herdr) symlinked into `~/.config` on each rebuild |
+| `config/` | Dotfiles (nvim, alacritty) symlinked into `~/.config` on each rebuild |
 | `users/` | User account |
 
 ## Layout
