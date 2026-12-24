@@ -13,7 +13,7 @@ A flake-based NixOS configuration for my machine (`ishrak-nixos`): AMD GPU (RX 9
 | `modules/programs` | Configured tools: Neovim (LazyVim, with LSPs/formatters for Nix, Lua, Go, C/C++, TS/JS, Python, Dart/Flutter, Markdown), zsh (Starship, Zinit plugins, fzf-tab), fzf/fd/bat/eza/zoxide, git (SSH-signed commits), SSH agent, mise (dev tool manager, with nix-ld), Alacritty and Herdr configs, JetBrainsMono Nerd Font |
 | `modules/packages/cli` | curl, wget, unzip, ripgrep, tmux |
 | `modules/packages/dev` | git, gh, gcc, gnumake, claude-code |
-| `modules/packages/llm` | llama.cpp built for ROCm (gfx1200 only), pi-agent (pinned prebuilt binary) |
+| `modules/packages/llm` | llama.cpp built for ROCm (gfx1200 only), pi (official TypeScript agent, pinned prebuilt binary; extensions listed in `config/pi/settings.json`) |
 | `modules/packages/apps` | Google Chrome, Bitwarden (desktop + CLI), Herdr, qBittorrent, mpv |
 | `config/` | Dotfiles (nvim, alacritty) symlinked into `~/.config` on each rebuild |
 | `users/` | User account |
